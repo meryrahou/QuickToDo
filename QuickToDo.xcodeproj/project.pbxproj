@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C4B9E6422DBEE1470081435A /* QuickToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickToDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4E0EAA92DBED9F800B7B466 /* QuickToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickToDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C4B9E6442DBEE1470081435A /* QuickToDo */ = {
+		C4E0EAAB2DBED9F800B7B466 /* QuickToDo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = QuickToDo;
 			sourceTree = "<group>";
@@ -19,7 +19,7 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		C4B9E63F2DBEE1470081435A /* Frameworks */ = {
+		C4E0EAA62DBED9F800B7B466 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,18 +29,18 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		C4B9E6392DBEE1470081435A = {
+		C4E0EAA02DBED9F800B7B466 = {
 			isa = PBXGroup;
 			children = (
-				C4B9E6442DBEE1470081435A /* QuickToDo */,
-				C4B9E6432DBEE1470081435A /* Products */,
+				C4E0EAAB2DBED9F800B7B466 /* QuickToDo */,
+				C4E0EAAA2DBED9F800B7B466 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		C4B9E6432DBEE1470081435A /* Products */ = {
+		C4E0EAAA2DBED9F800B7B466 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C4B9E6422DBEE1470081435A /* QuickToDo.app */,
+				C4E0EAA92DBED9F800B7B466 /* QuickToDo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,64 +48,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		C4B9E6412DBEE1470081435A /* QuickToDo */ = {
+		C4E0EAA82DBED9F800B7B466 /* QuickToDo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C4B9E6512DBEE1480081435A /* Build configuration list for PBXNativeTarget "QuickToDo" */;
+			buildConfigurationList = C4E0EAB82DBED9FA00B7B466 /* Build configuration list for PBXNativeTarget "QuickToDo" */;
 			buildPhases = (
-				C4B9E63E2DBEE1470081435A /* Sources */,
-				C4B9E63F2DBEE1470081435A /* Frameworks */,
-				C4B9E6402DBEE1470081435A /* Resources */,
+				C4E0EAA52DBED9F800B7B466 /* Sources */,
+				C4E0EAA62DBED9F800B7B466 /* Frameworks */,
+				C4E0EAA72DBED9F800B7B466 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				C4B9E6442DBEE1470081435A /* QuickToDo */,
+				C4E0EAAB2DBED9F800B7B466 /* QuickToDo */,
 			);
 			name = QuickToDo;
 			packageProductDependencies = (
 			);
 			productName = QuickToDo;
-			productReference = C4B9E6422DBEE1470081435A /* QuickToDo.app */;
+			productReference = C4E0EAA92DBED9F800B7B466 /* QuickToDo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		C4B9E63A2DBEE1470081435A /* Project object */ = {
+		C4E0EAA12DBED9F800B7B466 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1620;
 				LastUpgradeCheck = 1620;
 				TargetAttributes = {
-					C4B9E6412DBEE1470081435A = {
+					C4E0EAA82DBED9F800B7B466 = {
 						CreatedOnToolsVersion = 16.2;
 					};
 				};
 			};
-			buildConfigurationList = C4B9E63D2DBEE1470081435A /* Build configuration list for PBXProject "QuickToDo" */;
+			buildConfigurationList = C4E0EAA42DBED9F800B7B466 /* Build configuration list for PBXProject "QuickToDo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = C4B9E6392DBEE1470081435A;
+			mainGroup = C4E0EAA02DBED9F800B7B466;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = C4B9E6432DBEE1470081435A /* Products */;
+			productRefGroup = C4E0EAAA2DBED9F800B7B466 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				C4B9E6412DBEE1470081435A /* QuickToDo */,
+				C4E0EAA82DBED9F800B7B466 /* QuickToDo */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		C4B9E6402DBEE1470081435A /* Resources */ = {
+		C4E0EAA72DBED9F800B7B466 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +115,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		C4B9E63E2DBEE1470081435A /* Sources */ = {
+		C4E0EAA52DBED9F800B7B466 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -125,7 +125,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		C4B9E64F2DBEE1480081435A /* Debug */ = {
+		C4E0EAB62DBED9FA00B7B466 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -188,7 +188,7 @@
 			};
 			name = Debug;
 		};
-		C4B9E6502DBEE1480081435A /* Release */ = {
+		C4E0EAB72DBED9FA00B7B466 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -243,18 +243,16 @@
 			};
 			name = Release;
 		};
-		C4B9E6522DBEE1480081435A /* Debug */ = {
+		C4E0EAB92DBED9FA00B7B466 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = QuickToDoIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = QuickToDo/QuickToDo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"QuickToDo/Preview Content\"";
-				DEVELOPMENT_TEAM = S662UNGP4L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -270,18 +268,16 @@
 			};
 			name = Debug;
 		};
-		C4B9E6532DBEE1480081435A /* Release */ = {
+		C4E0EABA2DBED9FA00B7B466 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = QuickToDoIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_ENTITLEMENTS = QuickToDo/QuickToDo.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"QuickToDo/Preview Content\"";
-				DEVELOPMENT_TEAM = S662UNGP4L;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -300,25 +296,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		C4B9E63D2DBEE1470081435A /* Build configuration list for PBXProject "QuickToDo" */ = {
+		C4E0EAA42DBED9F800B7B466 /* Build configuration list for PBXProject "QuickToDo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C4B9E64F2DBEE1480081435A /* Debug */,
-				C4B9E6502DBEE1480081435A /* Release */,
+				C4E0EAB62DBED9FA00B7B466 /* Debug */,
+				C4E0EAB72DBED9FA00B7B466 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C4B9E6512DBEE1480081435A /* Build configuration list for PBXNativeTarget "QuickToDo" */ = {
+		C4E0EAB82DBED9FA00B7B466 /* Build configuration list for PBXNativeTarget "QuickToDo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				C4B9E6522DBEE1480081435A /* Debug */,
-				C4B9E6532DBEE1480081435A /* Release */,
+				C4E0EAB92DBED9FA00B7B466 /* Debug */,
+				C4E0EABA2DBED9FA00B7B466 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = C4B9E63A2DBEE1470081435A /* Project object */;
+	rootObject = C4E0EAA12DBED9F800B7B466 /* Project object */;
 }
